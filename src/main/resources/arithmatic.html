@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="number" id="a" placeholder="First number">
+<input type="number" id="b" placeholder="Second number">
+
+<button onclick="calc('+')">+</button>
+<button onclick="calc('-')">-</button>
+<button onclick="calc('*')">*</button>
+<button onclick="calc('/')">/</button>
+
+<p id="result"></p>
+
+<script>
+  function calc(op) {
+    let x = Number(document.getElementById("a").value);
+    let y = Number(document.getElementById("b").value);
+    let ans;
+
+    if(op == '+') ans = x + y;
+    if(op == '-') ans = x - y;
+    if(op == '*') ans = x * y;
+    if(op == '/') ans = x / y;
+
+    document.getElementById("result").innerHTML = ans;
+  }
+</script>
+
+</body>
+</html>
